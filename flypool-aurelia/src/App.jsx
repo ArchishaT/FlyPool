@@ -114,7 +114,11 @@ export default function App() {
           </div>
           <div className="hero-caption"><span>01 / 03</span><span>THE ART OF ARRIVAL</span></div>
         </section>
-
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
         <section className="booking-wrap" id="book" aria-labelledby="booking-title">
           <div className="booking-heading">
             <div>
