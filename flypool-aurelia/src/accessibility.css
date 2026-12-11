@@ -1,0 +1,55 @@
+/* Accessibility layer: readable sizes (rem), contrast, targets, focus, text-size + high-contrast modes */
+html[data-size="large"] { font-size: 112.5%; }
+html[data-size="xlarge"] { font-size: 125%; }
+body { font-size: 1rem; line-height: 1.5; }
+:root { --muted: #5a5951; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.skip-link { position: absolute; left: 12px; top: -80px; z-index: 100; background: #000; color: #fff; padding: 12px 18px; font-size: 1rem; }
+.skip-link:focus { top: 8px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 3px solid #0b57d0; outline-offset: 3px; box-shadow: 0 0 0 6px #fff; }
+main:focus { outline: none; }
+.topline { height: auto; min-height: 36px; padding-top: 6px; padding-bottom: 6px; gap: 8px 18px; flex-wrap: wrap; font-size: .8125rem; letter-spacing: .08em; }
+.topline-right { gap: 18px; flex-wrap: wrap; font-size: .8125rem; }
+.a11y-bar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.a11y-bar > span { margin-right: 4px; }
+.a11y-bar button { min-height: 32px; min-width: 38px; padding: 2px 10px; background: transparent; color: #f1ead9; border: 1px solid #cbbf9f; font-size: .875rem; }
+.a11y-bar button[aria-pressed="true"] { background: #f1ead9; color: #25272d; font-weight: 700; }
+.main-nav a { font-size: 1rem; color: #4a4d45; }
+.text-button, .outline-button { font-size: .9375rem; min-height: 44px; }
+.eyebrow { font-size: .8125rem; color: #6b5a39; }
+.eyebrow.light { color: #f0e8d6; }
+.hero-content > p { font-size: 1.125rem; }
+.hero-link { font-size: 1rem; min-height: 44px; }
+.hero-caption { font-size: .8125rem; }
+.booking-heading > p { font-size: 1.0625rem; }
+.booking-note, .flexible-note { font-size: .9375rem; color: #55594f; }
+.trip-tab { font-size: 1rem; min-height: 44px; }
+.field label { font-size: .8125rem; letter-spacing: .08em; color: #6b5a39; }
+.field-control input, .field-control select { font-size: 1rem; min-height: 32px; }
+.traveller-control { font-size: 1rem; }
+.traveller-control button { min-width: 44px; min-height: 44px; }
+.search-button { font-size: 1.0625rem; min-height: 52px; }
+.form-notice { font-size: 1rem; color: #7a2e20; }
+.subtle-link { font-size: .9375rem; }
+.destination-info > div span { font-size: .9375rem; color: #55594f; }
+.destination-info p { font-size: 1rem; color: #55594f; }
+.destination-price { font-size: 1rem; min-height: 44px; }
+.experience-copy > p { font-size: 1.0625rem; }
+.promise-item p { font-size: 1rem; max-width: none; color: #55594f; }
+.site-footer > span { font-size: .8125rem; }
+.details-fields { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+@media (max-width: 640px) {
+  .topline > span:first-child { display: none; }
+  .route-fields { grid-template-columns: 1fr; }
+  .swap-button { justify-self: center; margin: 0; }
+  .details-fields { grid-template-columns: 1fr; }
+  .field label, .field-control input, .field-control select { font-size: inherit; }
+  .field-control input, .field-control select, .traveller-control { font-size: 1rem; }
+  .field label { font-size: .8125rem; }
+}
+html[data-contrast="high"] { --paper: #fff; --ink: #000; --muted: #222; --line: #000; --forest: #14161a; --forest-deep: #000; color: #000; }
+html[data-contrast="high"] body { background: #fff; }
+html[data-contrast="high"] .field, html[data-contrast="high"] .booking-panel, html[data-contrast="high"] .flight-card, html[data-contrast="high"] .results-card, html[data-contrast="high"] .chat-log, html[data-contrast="high"] .msg { border-color: #000; }
+html[data-contrast="high"] .field label, html[data-contrast="high"] .main-nav a, html[data-contrast="high"] .booking-note, html[data-contrast="high"] .flexible-note, html[data-contrast="high"] .destination-info p, html[data-contrast="high"] .destination-info > div span, html[data-contrast="high"] .promise-item p { color: #000; }
+html[data-contrast="high"] .eyebrow:not(.light) { color: #000; }
+html[data-contrast="high"] a:not(.skip-link) { text-decoration: underline; }
